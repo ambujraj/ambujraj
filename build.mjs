@@ -12,7 +12,7 @@ const CHAT = [
   ["me", "Taking a sprawling system and making it simple."],
   ["them", "and when you're not working?"],
   ["me", "Ukulele, pencil sketches, nine nights of dandiya."],
-  ["me", "Also, burrata is a personality."],
+  ["me", "And I'll wait for a plane to cross the shot."],
   ["them", "where do I find you?"],
   ["me", "ambujraj.com", "link"],
 ];
